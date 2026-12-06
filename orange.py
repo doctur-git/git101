@@ -1,1 +1,1 @@
-print("I love orange")
+print("I love oranges!")
